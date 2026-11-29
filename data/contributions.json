@@ -1,22 +1,22 @@
 {
   "username": "BenMacDeezy",
-  "generated_at": "2026-11-28T15:30:33Z",
+  "generated_at": "2026-11-29T15:32:27Z",
   "range": {
-    "start": "2025-11-23",
+    "start": "2025-11-30",
+    "end": "2026-11-29"
+  },
+  "total_contributions": 11356,
+  "active_days": 265,
+  "avg_per_active_day": 42.9,
+  "current_streak": {
+    "length": 235,
+    "start": "2026-04-08",
     "end": "2026-11-28"
   },
-  "total_contributions": 11355,
-  "active_days": 264,
-  "avg_per_active_day": 43.0,
-  "current_streak": {
-    "length": 234,
-    "start": "2026-04-08",
-    "end": "2026-11-27"
-  },
   "longest_streak": {
-    "length": 234,
+    "length": 235,
     "start": "2026-04-08",
-    "end": "2026-11-27"
+    "end": "2026-11-28"
   },
   "best_day": {
     "date": "2026-06-01",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-11",
-      "total": 618
+      "total": 619
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1559,6 +1531,10 @@
     },
     {
       "date": "2026-11-28",
+      "count": 1
+    },
+    {
+      "date": "2026-11-29",
       "count": 0
     }
   ]
